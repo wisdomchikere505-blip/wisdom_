@@ -1,0 +1,81 @@
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(to right,#001f4d,#0047ab);
+color:white;
+}
+
+header{
+background:#000c2e;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:cyan;
+}
+
+.hero{
+text-align:center;
+padding:100px;
+animation:fade 2s;
+}
+
+.content{
+padding:50px;
+}
+
+.project{
+background:rgba(255,255,255,0.1);
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px 20px;
+background:cyan;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000c2e;
+margin-top:50px;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+@media(max-width:768px){
+
+.hero{
+padding:50px;
+}
+
+nav{
+display:flex;
+flex-direction:column;
+}
+
+}
