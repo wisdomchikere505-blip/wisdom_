@@ -1,8 +1,12 @@
 function welcome(){
-alert("Welcome to my website!");
+alert("Welcome to my Personal Website!");
 }
 
 function sendMessage(){
-alert("Your message has been sent!");
+alert("Thank you! Your message has been sent.");
 return true;
+}
+
+window.onload = function(){
+console.log("Website loaded successfully");
 }
